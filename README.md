@@ -4,11 +4,6 @@ Project ini mengimplementasikan algoritma **K-Means Clustering** untuk melakukan
 
 ## Status Implementasi
 
-
-```bash
-python kmeans_clustering.py
-```
-
 Pipeline selesai sampai tahap akhir dan menghasilkan:
 
 - 5 cluster pelanggan.
