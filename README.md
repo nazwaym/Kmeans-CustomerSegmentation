@@ -4,7 +4,6 @@ Project ini mengimplementasikan algoritma **K-Means Clustering** untuk melakukan
 
 ## Status Implementasi
 
-Implementasi **sudah berhasil** dijalankan dan diverifikasi pada 16 Juni 2026 dengan command:
 
 ```bash
 python kmeans_clustering.py
