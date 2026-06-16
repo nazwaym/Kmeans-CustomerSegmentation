@@ -1,0 +1,6 @@
+Cluster,Jumlah_Pelanggan,Avg_Age,Avg_Income,Avg_Spending,Min_Income,Max_Income,Min_Spending,Max_Spending,Female_Count,Male_Count,Persona,Deskripsi,Strategi_Marketing
+0,81,42.72,55.3,49.52,39,76,34,61,47,34,[STANDARD] Standard Customers,"Average Income, Average Spending","General promotions, referral programs, mid-tier loyalty. Segmen terbesar - potensi untuk di-upgrade ke premium."
+1,39,32.69,86.54,82.13,69,137,63,97,23,16,[TARGET] Target Customers,"High Income, High Spending","Premium loyalty program, VIP membership, exclusive product launches, personalized recommendations. Fokus retention dan upselling."
+2,22,25.27,25.77,79.36,15,39,61,99,13,9,[CARELESS] Careless Customers,"Low Income, High Spending","Budget-friendly bundling, installment plans, cashback programs. Monitor credit risk, tawarkan value deals."
+3,35,41.11,88.2,17.11,70,137,1,39,17,18,[CAREFUL] Careful Customers,"High Income, Low Spending","Targeted promotions, personalized discounts, engagement campaigns. Potensi besar untuk konversi menjadi high spender."
+4,23,45.22,26.35,20.91,15,39,3,40,13,10,[SENSIBLE] Sensible Customers,"Low Income, Low Spending","Seasonal promotions, flash sales, basic loyalty points. Fokus cost-effective engagement, jangan over-invest."
