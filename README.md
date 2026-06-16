@@ -3,7 +3,6 @@
 Project ini mengimplementasikan algoritma **K-Means Clustering** untuk melakukan segmentasi pelanggan mall berdasarkan dataset `Mall_Customers.csv`. Tujuan utamanya adalah membagi pelanggan ke beberapa kelompok berdasarkan pola **Annual Income** dan **Spending Score**, lalu menerjemahkan hasil cluster menjadi insight bisnis yang mudah dipakai untuk strategi marketing.
 
 ## Status Implementasi
-
 Pipeline selesai sampai tahap akhir dan menghasilkan:
 
 - 5 cluster pelanggan.
@@ -31,6 +30,10 @@ Dataset yang digunakan berada di:
 ```text
 data/Mall_Customers.csv
 ```
+
+Sumber dataset:
+
+[Mall Customer Segmentation Data - Kaggle](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-r)
 
 Detail dataset:
 
